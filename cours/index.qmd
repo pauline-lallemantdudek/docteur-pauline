@@ -47,3 +47,25 @@ Particularités en pédiatrie.
 :::
 :::
 
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .p-4}
+::: {.mb-2}
+<span class="badge-academic badge-terracotta">DU Neuro-urologie</span>
+<span class="badge-academic badge-sage">Nouveau</span>
+:::
+
+### Le sondage urinaire intermittent en pédiatrie
+Indications, objectifs, matériel, apprentissage et conséquences du cathétérisme intermittent chez l'enfant.
+
+- **Format :** Présentation interactive Reveal.js
+- **Durée :** 30 minutes
+
+::: {.d-flex .gap-2 .mt-3}
+[Consulter](sondage-urinaire-intermittent.qmd){.btn .btn-sm .btn-outline-primary target="_blank"}
+[Version PDF ↗](sondage-urinaire-intermittent.html?print-pdf){.btn .btn-sm .btn-secondary target="_blank"}
+[Monographie](monographie-sondage-urinaire-intermittent.qmd){.btn .btn-sm .monographie}
+:::
+:::
+:::
+
+:::

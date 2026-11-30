@@ -1,0 +1,148 @@
+---
+title: "Le sondage urinaire intermittent en pédiatrie"
+subtitle: "Cours de DU de neuro-urologie"
+author: "Dr Pauline LALLEMANT-DUDEK"
+description: "Monographie du Dr Pauline Lallemant-Dudek : indications, objectifs, matériel, apprentissage et conséquences du sondage urinaire intermittent chez l'enfant."
+include-in-header:
+  text: |
+    <style>
+      #title-block-header .description { display: none; }
+    </style>
+bibliography: references.bib
+citeproc: true
+csl: https://www.zotero.org/styles/human-reproduction
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+Service de Médecine Physique et de Réadaptation pédiatrique, Hôpital Armand Trousseau, APHP, Sorbonne Université
+
+## 1. Indications et objectifs
+
+### 1.1. Les objectifs du cathétérisme urinaire intermittent
+
+Ce sont les mêmes objectifs que pour la prise en charge adulte : obtenir la vidange de la vessie de manière :
+
+-   complète
+-   régulière
+-   à basse pression
+
+Ceci dans le but de :
+
+-   préserver la fonction rénale
+-   aider à obtenir une continence sociale
+
+### 1.2. Les pathologies en pédiatrie
+
+La pathologie la plus fréquente en pédiatrie nécessitant la mise en place de sondages urinaires intermittents est :
+
+-   les dysraphismes spinaux : ouverts qui nécessitent dans la grande majorité des cas cette mise en place, une partie des dysraphismes fermés
+-   les malformations périnéales type sinus uro génital ou cloaque chez la fille
+-   les troubles neuro-fonctionnels
+-   les maladies inflammatoires du système nerveux central (ADEM, SEP…)
+-   les rétentions urinaires dans certaines maladies dégénératives ou polyhandicap
+
+### 1.3. Les méthodes de sondages urinaires intermittents
+
+Il peut s’agir de sondages réalisés :
+
+-   par un tiers : hétéro-soins
+-   par l’enfant lui-même : auto-soins (rarement avant l’âge de 6 ou 7 ans)
+
+Les sondages peuvent être réalisés :
+
+-   par les voies naturelles
+-   par une cystostomie continente, dite de Mitrofanoff (schéma)
+
+Les pièges des sondages par les voies urinaires en pédiatrie :
+
+-   le repérage du méat urinaire difficile chez la fille
+-   le paraphimosis ou sténose du méat urinaire chez le garçon
+-   la longueur urétrale variable selon âge et sexe
+-   la compliance du patient : toujours chercher à obtenir le consentement et réaliser les soins dans de bonnes conditions et de manière indolore
+-   la constipation (comme chez l’adulte)
+
+## 2. Matériel et apprentissage
+
+### 2.1. Consignes générales
+
+Les consignes d’hygiène sont les mêmes que chez l’adulte :
+
+-   se laver les mains avant le soin
+-   une douche par jour
+-   une toilette intime avant le sondage si souillure
+-   pas d’application antiseptique avant le soin
+-   éviter de toucher la sonde urinaire (sauf si elle est gainée)
+
+Le sondage urinaire intermittent est un geste propre, non stérile.
+
+Le choix de la sonde est réalisé avec l’enfant et ses parents. Le diamètre (Charrière / French) est adapté au calibre urétral de l'enfant. Les sondes utilisées sont hydrophiles prêtes à l'emploi ou pré-lubrifiées, de longueur adaptée au sexe et à l'âge. Différentes sondes sont testées, celle choisie doit permettre un sondage facile, sans douleur, et adapté à la position et dextérité de la personne qui sonde : enfant ou adulte.
+
+La sonde choisie doit être modifiée régulièrement afin de grandir en diamètre et longueur en fonction de l’anatomie de l’enfant.
+
+Le positionnement varie selon l’âge :
+
+-   chez le tout-petit : la position allongée est préférable
+-   puis selon la tonicité du tronc : la position assise sur le pot ou les toilettes est à préférer
+
+### 2.2. Spécificités pédiatriques
+
+L’apprentissage de l’auto ou hétéro-soin doit se faire dans un cadre d’éducation thérapeutique du patient (label ARS) au sein d’une équipe spécialisée avec des membres formés (selon les possibilités locales) : Infirmier, médecin, psychologue, ergothérapeute, kinésithérapeute…
+
+Les explications doivent être adaptées à la compréhension de l’enfant. Si les sondages sont mis en place chez le tout-petit, il sera nécessaire de faire des points d’information qui lui sont dédiés au fur et à mesure de sa croissance et ses capacités de compréhension
+
+La transmission de l’hétéro vers l’auto-soin quand cela est possible doit se faire de manière progressive toujours encadrée dans un ETP, quand l’enfant en est capable et le souhaite.
+
+La mise en place des cathétérismes intermittents ne doit empêcher aucune activité et notamment aucun mode de garde. Cela peut nécessiter la prescription et l’organisation d’IDE sur le temps de garde en crèche ou école (PAI), ainsi que la mise à disposition d’un toilette autre que celui des autres enfants.
+
+Une revue narrative reprend les indispensables de la mise en place du cathétérisme intermittent en pédiatrie [@zhou2026guidelines].
+
+## 3. Conséquences de la mise en place des sondages urinaires intermittents
+
+Les bienfaits médicaux des sondages urinaires intermittents sont clairement établis pour notamment la préservation du haut appareil urinaire et sont recommandés par l’EAU et ESPU [@stein_eauespu_2020].
+
+Les conséquences psychologiques sur l’enfant et leurs parents sont moins étudiés. Voici quelques exemples sur de petites cohortes.
+
+[@sari2024investigation]
+
+Dans cette étude réalisée en Turquie, auprès d’une population d’accompagnants de 45 enfants âgés de 6 ans en moyenne, suivis dans un contexte de dysraphisme spinal, les facteurs majorant l’anxiété parentale (mères uniquement) sont :
+
+-   l’absence d’éducation par un soignant
+-   l’existence d’infection urinaire depuis moins de 3 mois
+-   l’incontinence fécale
+
+[@smith2016effectiveness]
+
+Dans cette étude aux Etats Unis portant sur 210 enfants suivis dans un contexte de dysraphisme : il n’y a pas de lien retrouvé entre obtention de continence urinaire et fécale et qualité de vie des enfants et parents.
+
+[@hayes2023facilitators]
+
+Dans cette étude, 40 familles ont été étudiées via un interview semi-structurée pour identifier les facteurs facilitants et les freins pour le passage de l’hétéro à l’auto-soin chez l’enfant. Ils ont identifié les facteurs facilitants :
+
+-   l’envie d’apprendre l’auto-soin,
+-   un apprentissage pratique de la technique du soin,
+-   la maîtrise des techniques permettant d'acquérir une autonomie émotionnelle et physique
+
+Les freins identifiés sont :
+
+-   la réticence du patient ou de l'aidant,
+-   un équipement inadapté,
+-   des expériences négatives passées,
+-   un manque de connaissances sur l'anatomie et le fonctionnement des voies urinaires,
+-   une malformation ou anatomie particulière
+-   et/ou d'un handicap intellectuel modéré à sévère.
+
+## 4. Conclusion
+
+Le cathétérisme urinaire intermittent en pédiatrie est une prise en charge essentielle dont l'objectif principal est d'assurer une vidange vésicale complète, régulière et à basse pression. Cette démarche permet à la fois de préserver durablement la fonction rénale et de favoriser l'obtention d'une continence sociale indispensable à l'épanouissement de l'enfant.
+
+Sur le plan pratique, la réussite du soin repose sur un apprentissage progressif de l'auto-soin ou de l'hétéro-soin, structuré dans le cadre d'une Éducation Thérapeutique du Patient (ETP). Une coordination étroite entre l'équipe pluridisciplinaire, la famille, les aidants et le milieu scolaire (via la mise en place d'un PAI) est indispensable pour garantir la continuité des soins sans restreindre les activités quotidiennes de l'enfant.
+
+Enfin, au-delà des aspects purement techniques et médicaux, il est fondamental de prendre en compte le retentissement psychologique de cette pratique. Un accompagnement bienveillant et régulier des familles et de l'enfant permet de lever les freins à l'autonomie, de réduire l'anxiété parentale et d'assurer une meilleure qualité de vie au quotidien.
+
+## Références
+
+::: {#refs}
+:::
