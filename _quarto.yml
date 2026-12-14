@@ -1,3 +1,8 @@
+profile:
+  # Menus et pied de page français dans _quarto-fr.yml, anglais dans _quarto-en.yml
+  # (sinon Quarto additionne les deux listes de menus).
+  default: fr
+
 project:
   type: website
   output-dir: _site
@@ -6,6 +11,19 @@ project:
     - .nojekyll
 
 lang: fr
+
+# Site bilingue (babelquarto) : français à la racine, anglais sous /en/.
+# Les pages anglaises sont les fichiers *.en.qmd ; menus et pied de page anglais dans _quarto-en.yml.
+babelquarto:
+  mainlanguage: 'fr'
+  languages: ['en']
+  languagelinks: navbar
+  icon: "bi bi-translate"
+  languagecodes:
+    - name: fr
+      text: "Français"
+    - name: en
+      text: "English"
 # Rétablit le zoom sur mobile dans les diaporamas (sans effet sur les pages HTML).
 include-after-body: assets/revealjs-zoom.html
 
@@ -19,30 +37,6 @@ website:
     locale: fr_FR
     site-name: "Dr Pauline Lallemant-Dudek"
   twitter-card: true
-
-  navbar:
-    background: "#1d568f"
-    search: true
-    left:
-      - href: index.qmd
-        text: "Accueil"
-      - href: cv.qmd
-        text: "Parcours & CV"
-      - href: cours/index.qmd
-        text: "Cours & Ressources"
-    right:
-      - icon: envelope-fill
-        href: mailto:pauline.lallemant@aphp.fr
-        aria-label: "Écrire par courriel"
-
-  page-footer:
-    border: true
-    background: "#3296c8"
-    left: "© 2026 Dr Pauline Lallemant-Dudek"
-    center: "Sorbonne Université — AP-HP"
-    right:
-      - text: "Mentions légales"
-        href: mentions-legales.qmd
 
 format:
   html:

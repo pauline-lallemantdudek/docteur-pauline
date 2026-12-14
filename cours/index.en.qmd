@@ -1,0 +1,71 @@
+---
+title: "Courses & Teaching Materials"
+subtitle: "Sorbonne Université"
+toc: false
+---
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .p-4}
+::: {.mb-2}
+<span class="badge-academic badge-terracotta">DIU in Neuro-urology</span>
+<span class="badge-academic badge-sage">New</span>
+:::
+
+### Enuresis in children
+Definition, prevalence, diagnostic approach and therapeutic management in children.
+
+- **Format:** Interactive Reveal.js presentation
+- **Duration:** 30 minutes
+
+::: {.d-flex .gap-2 .mt-3}
+[View (in French)](../../cours/enuresie.html){.btn .btn-sm .btn-outline-primary target="_blank" hreflang="fr"}
+[PDF version (in French) ↗](../../cours/enuresie.html?print-pdf){.btn .btn-sm .btn-secondary target="_blank" hreflang="fr"}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .p-4}
+::: {.mb-2}
+<span class="badge-academic badge-terracotta">SFUPA 2026 Congress</span>
+<span class="badge-academic badge-sage">New</span>
+:::
+
+### The urodynamic assessment
+Particularities in paediatrics.
+
+- **Format:** Interactive Reveal.js presentation
+- **Duration:** 30 minutes
+
+::: {.d-flex .gap-2 .mt-3}
+[View (in French)](../../cours/bilanUroPed.html){.btn .btn-sm .btn-outline-primary target="_blank" hreflang="fr"}
+[PDF version (in French) ↗](../../cours/bilanUroPed.html?print-pdf){.btn .btn-sm .btn-secondary target="_blank" hreflang="fr"}
+[Monograph (in French)](../../cours/monographie-bilan-urodynamique.html){.btn .btn-sm .monographie hreflang="fr"}
+:::
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .p-4}
+::: {.mb-2}
+<span class="badge-academic badge-terracotta">University Diploma (DU) in Neuro-urology</span>
+<span class="badge-academic badge-sage">New</span>
+:::
+
+### Intermittent urinary catheterisation in paediatrics
+Indications, objectives, equipment, learning and consequences of intermittent catheterisation in children.
+
+- **Format:** Interactive Reveal.js presentation
+- **Duration:** 30 minutes
+
+::: {.d-flex .gap-2 .mt-3}
+[View (in French)](../../cours/sondage-urinaire-intermittent.html){.btn .btn-sm .btn-outline-primary target="_blank" hreflang="fr"}
+[PDF version (in French) ↗](../../cours/sondage-urinaire-intermittent.html?print-pdf){.btn .btn-sm .btn-secondary target="_blank" hreflang="fr"}
+[Monograph (in French)](../../cours/monographie-sondage-urinaire-intermittent.html){.btn .btn-sm .monographie hreflang="fr"}
+:::
+:::
+:::
+
+:::

@@ -1,0 +1,123 @@
+---
+title: ""
+pagetitle: "Paediatric Physical Medicine and Rehabilitation physician in Paris, Hôpital Armand-Trousseau"
+description: "Dr Pauline Lallemant-Dudek, paediatric Physical Medicine and Rehabilitation physician, Head of Department at the Hôpital Armand-Trousseau (Paris 12th). Sector 1 consultations, appointment booking, access and teaching resources."
+toc: false
+include-in-header:
+  text: |
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Physician",
+      "name": "Dr Pauline Lallemant-Dudek",
+      "url": "https://docteur-pauline.fr/en/",
+      "image": "https://docteur-pauline.fr/assets/photoPLD_v2.jpg",
+      "medicalSpecialty": ["PhysicalMedicineAndRehabilitation", "Pediatric"],
+      "description": "Specialist physician in paediatric Physical Medicine and Rehabilitation, MCU-PH, Hôpital Armand-Trousseau (AP-HP) and Sorbonne Université.",
+      "telephone": "+33144736851",
+      "email": "mailto:pauline.lallemant@aphp.fr",
+      "identifier": {"@type": "PropertyValue", "propertyID": "RPPS", "value": "10101093945"},
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "26 avenue du Docteur Arnold-Netter",
+        "postalCode": "75012",
+        "addressLocality": "Paris",
+        "addressCountry": "FR"
+      },
+      "hospitalAffiliation": {
+        "@type": "Hospital",
+        "name": "Hôpital Armand-Trousseau (AP-HP)",
+        "url": "https://www.aphp.fr/offre-de-soin/service/42"
+      },
+      "potentialAction": {
+        "@type": "ReserveAction",
+        "target": "https://www.doctolib.fr/medecine-physique-et-de-readaptation/paris/pauline-lallemant?agenda_ids%5B%5D=42523",
+        "name": "Book an appointment on Doctolib"
+      },
+      "sameAs": [
+        "https://www.aphp.fr/offre-de-soin/medecin/4036203/088/42",
+        "https://www.doctolib.fr/medecine-physique-et-de-readaptation/paris/pauline-lallemant"
+      ]
+    }
+    </script>
+---
+
+::: {.card .p-4 .mb-4 style="border-left: 4px solid #C85A32 !important;"}
+::: {.grid .align-items-center}
+::: {.g-col-12 .g-col-md-9}
+# Dr Pauline Lallemant‑Dudek
+
+<span class="badge-academic badge-terracotta">Sorbonne Université</span>
+<span class="badge-academic badge-sage">AP-HP Armand-Trousseau</span>
+<span class="badge-academic badge-terracotta">Paediatric Physical Medicine and Rehabilitation</span>
+
+**Associate Professor — Hospital Practitioner** at Sorbonne Université and Head of Department in Paediatric Physical and Rehabilitation Medicine at the Hôpital Armand-Trousseau. 
+
+This portal centralises all of the teaching activities, the course materials as well as the academic and scientific career path.
+:::
+
+::: {.g-col-12 .g-col-md-3 .text-center}
+![](assets/photoPLD_v2.jpg){width=250px fig-alt="Portrait of Dr Pauline Lallemant-Dudek"}
+:::
+:::
+:::
+
+## [📅]{aria-hidden="true"} Appointments & Consultations
+
+::: {.card .p-4 .mb-4}
+### Department of Paediatric Physical and Rehabilitation Medicine
+**Hôpital Armand-Trousseau (AP-HP, Assistance Publique – Hôpitaux de Paris)**  
+*Public consultation — Sector 1 contracted (AP-HP rates)*
+
+::: {.grid .mt-3}
+
+::: {.g-col-12 .g-col-md-6}
+#### [📍]{aria-hidden="true"} Address & Reception
+**Hôpital Armand-Trousseau**  
+26 avenue du Docteur Arnold-Netter  
+75012 Paris  
+
+- **Reception / Appointments:** `01 44 73 68 51`
+- **Online booking:** [Book an appointment on Doctolib ↗[ (new tab)]{.visually-hidden}](https://www.doctolib.fr/medecine-physique-et-de-readaptation/paris/pauline-lallemant?agenda_ids%5B%5D=42523){.btn .btn-sm .btn-primary .mt-2 target="_blank"}
+:::
+
+::: {.g-col-12 .g-col-md-6}
+#### [🚆]{aria-hidden="true"} How to get to the hospital?
+- **Metro:** Line 1 (Porte de Vincennes, Nation), Line 6 (Bel-Air, Picpus), Line 8 (Daumesnil, Michel Bizot)
+- **Bus:** Line 64 (Stop Hôpital Trousseau), Lines 29, 56 (Av. de Saint-Mandé), Line 26 (Cours de Vincennes)
+- **RER & Tram:** RER A (Nation) / Tramway T3a (Montempoivre, Alexandra David-Néel)
+
+[View the hospital map (image) ↗[ (new tab)]{.visually-hidden}](https://www.aphp.fr/sites/default/files/migrate-files/088%2020250210_plan_105.jpg){.btn .btn-sm .btn-outline-primary .mt-2 target="_blank"}
+:::
+
+:::
+
+::: {.callout-note appearance="simple" .mt-3}
+**Are you a community-based doctor?**  
+To refer your patients or to benefit from a medical expertise, please refer directly to the [Department of Paediatric Physical and Rehabilitation Medicine of the Hôpital Trousseau ↗[ (new tab)]{.visually-hidden}](https://www.aphp.fr/offre-de-soin/service/42){target="_blank"}.
+:::
+:::
+
+## [🧭]{aria-hidden="true"} Navigate the site
+
+::: {.grid .mt-4}
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .p-4}
+### [📚]{aria-hidden="true"} Courses & Teaching Area
+Access the course materials written in Quarto and integrated as interactive Reveal.js slideshows (DIU in Neuro-urology, Specialist Diploma (DES) in PRM, Teaching Unit “Health-Disability”).
+
+[View the courses →](cours/index.qmd){.btn .btn-outline-primary .mt-2}
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.card .h-100 .p-4}
+### [🔬]{aria-hidden="true"} Career path & Curriculum Vitae
+Discover the details of the research work in neurosciences, publications in international journals, oral communications and distinctions.
+
+[Explore the full CV →](cv.qmd){.btn .btn-outline-primary .mt-2}
+:::
+:::
+
+:::

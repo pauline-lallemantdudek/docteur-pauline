@@ -1,0 +1,26 @@
+# Menus et pied de page de la version française.
+website:
+  navbar:
+    background: "#1d568f"
+    search: true
+    left:
+      - href: index.qmd
+        text: "Accueil"
+      - href: cv.qmd
+        text: "Parcours & CV"
+      - href: cours/index.qmd
+        text: "Cours & Ressources"
+    right:
+      - icon: envelope-fill
+        href: mailto:pauline.lallemant@aphp.fr
+        aria-label: "Écrire par courriel"
+
+  page-footer:
+    border: true
+    background: "#3296c8"
+    left: "© 2026 Dr Pauline Lallemant-Dudek"
+    center: "Sorbonne Université — AP-HP"
+    right:
+      - text: "Mentions légales"
+        href: mentions-legales.qmd
+

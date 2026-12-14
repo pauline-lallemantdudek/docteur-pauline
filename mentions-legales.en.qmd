@@ -1,0 +1,37 @@
+---
+title: "Legal notice"
+description: "Legal notice of the site docteur-pauline.fr: publisher, hosting, personal data and liability."
+toc: false
+---
+
+## Publisher and editor-in-chief
+
+**Dr Pauline Lallemant-Dudek**  
+Specialist physician in Physical Medicine and Rehabilitation  
+Associate Professor – Hospital Practitioner (Sorbonne Université, AP-HP (Assistance Publique – Hôpitaux de Paris))  
+RPPS No. (French national health professional ID): 10101093945  
+Contact: [pauline.lallemant@aphp.fr](mailto:pauline.lallemant@aphp.fr)
+
+Place of practice: Department of Paediatric Physical and Rehabilitation Medicine, Hôpital Armand-Trousseau (AP-HP), 26 avenue du Docteur Arnold-Netter, 75012 Paris.
+
+## Hosting
+
+GitHub Inc. (GitHub Pages)  
+88 Colin P. Kelly Jr Street, San Francisco, CA 94107, United States  
+<https://github.com>
+
+## Nature of the information
+
+This site presents the professional career path, the teaching activities and the consultation arrangements of Dr Pauline Lallemant-Dudek. The published information complies with the rules on doctors' communication laid down by the French Public Health Code (article R.4127-19-1).
+
+The medical content and course materials are intended for information and training. They do not replace a medical consultation. **In case of emergency, call 15 or 112.**
+
+## Personal data and cookies
+
+This site does not place any cookies, does not use any audience measurement tool and does not collect any personal data. The fonts are loaded from the Google Fonts service, which transmits the visitor's IP address to Google.
+
+Online appointment booking takes place on the Doctolib site, which has its own privacy policy.
+
+## Intellectual property
+
+The texts and course materials are the property of their author. Any reproduction for commercial purposes is prohibited without authorisation. The names and logos of Sorbonne Université and of AP-HP belong to their respective owners.

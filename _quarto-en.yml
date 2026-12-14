@@ -1,0 +1,33 @@
+# Réglages propres à la version anglaise (chargés automatiquement par babelquarto).
+lang: en
+
+website:
+  description: "Dr Pauline Lallemant-Dudek, paediatric Physical Medicine and Rehabilitation physician (MCU-PH), Hôpital Armand-Trousseau AP-HP and Sorbonne Université, Paris."
+  open-graph:
+    locale: en_GB
+  navbar:
+    background: "#1d568f"
+    search: true
+    left:
+      - href: index.qmd
+        text: "Home"
+      - href: cv.qmd
+        text: "Career path & CV"
+      - href: cours/index.qmd
+        text: "Teaching & Resources"
+    right:
+      - icon: envelope-fill
+        href: mailto:pauline.lallemant@aphp.fr
+        aria-label: "Write by email"
+  page-footer:
+    border: true
+    background: "#3296c8"
+    left: "© 2026 Dr Pauline Lallemant-Dudek"
+    center: "Sorbonne Université — AP-HP"
+    right:
+      - text: "Legal notice"
+        href: mentions-legales.qmd
+
+format:
+  html:
+    toc-title: "On this page"
