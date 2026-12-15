@@ -45,7 +45,7 @@ pages_fr <- pages_fr[!grepl("^(en|site_libs)/", pages_fr)]
 # les cours restés en français ne reçoivent pas de balise hreflang="en".
 en_src <- list.files(".", pattern = "\\.en\\.qmd$", recursive = TRUE)
 en_src <- en_src[!grepl("^(_site|en)/", en_src)]
-pairs <- intersect(sub("\\.en\\.qmd$", ".html", sub("^\\./", "", en_src)), pages_fr)
+pairs  <- intersect(sub("\\.en\\.qmd$", ".html", sub("^\\./", "", en_src)), pages_fr)
 
 url_of <- function(lang, page) {
   page <- sub("(^|/)index\\.html$", "\\1", page)

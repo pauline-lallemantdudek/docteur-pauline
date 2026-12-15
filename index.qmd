@@ -105,7 +105,7 @@ Pour adresser vos patients ou bénéficier d'une expertise médicale, veuillez v
 ::: {.g-col-12 .g-col-md-6}
 ::: {.card .h-100 .p-4}
 ### [📚]{aria-hidden="true"} Espace Cours & Enseignement
-Accédez aux supports de cours rédigés sous Quarto et intégrés en diaporamas interactifs Reveal.js (DIU Neuro-urologie, DES MPR, UE Santé-Handicap).
+Accédez aux supports de cours rédigés et aux diaporamas (DIU Neuro-urologie, DES MPR, UE Santé-Handicap).
 
 [Consulter les cours →](cours/index.qmd){.btn .btn-outline-primary .mt-2}
 :::
